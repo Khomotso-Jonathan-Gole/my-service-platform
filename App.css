@@ -1,0 +1,128 @@
+/* src/App.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background: linear-gradient(135deg, #ffd6e7 0%, #c2f0ff 50%, #fff2cc 100%);
+  min-height: 100vh;
+}
+
+.App {
+  background: linear-gradient(45deg, #ffd6e7 0%, #c2f0ff 50%, #fff2cc 100%);
+  min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+  background: rgba(255, 255, 255, 0.95) !important;
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  backdrop-filter: blur(10px); /* Standard property */
+  border-bottom: 2px solid #ff85a2;
+}
+
+/* Navigation Styles */
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ff6b9d !important;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff3d7f !important;
+}
+
+/* Section Styles */
+#hero {
+  background: linear-gradient(45deg, #ff9ec0 0%, #ffdcec 100%) !important;
+  color: #7a3b5a;
+}
+
+#products {
+  background: linear-gradient(45deg, #a8e6ff 0%, #d4f3ff 100%) !important;
+}
+
+#custom-orders {
+  background: linear-gradient(45deg, #fff2a8 0%, #fff9d6 100%) !important;
+}
+
+#consultation {
+  background: linear-gradient(45deg, #c8a8ff 0%, #e6d6ff 100%) !important;
+}
+
+/* Button Styles */
+button {
+  background: linear-gradient(45deg, #ff6b9d, #ff8eb4) !important;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 157, 0.4);
+}
+
+/* Product Card Styles */
+.product-card {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  backdrop-filter: blur(10px); /* Standard property */
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Navigation Button Styles */
+.nav-button {
+  padding: 12px 24px;
+  background: white;
+  border: 2px solid #ff6b9d;
+  border-radius: 25px;
+  color: #ff6b9d;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: clamp(14px, 2vw, 16px);
+  min-width: 140px;
+}
+
+.nav-button:hover {
+  background: #fff0f5;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 157, 0.3);
+}
+
+.nav-button.active {
+  background: #ff6b9d;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 157, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-button {
+    min-width: 120px;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-button {
+    min-width: 100px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
