@@ -1,0 +1,20 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "amigurumi",
+    "Bohlale",
+    "Crochet",
+    "gole",
+    "Gole",
+    "khomotso",
+    "Khomotso",
+    "TTFB",
+    "Tungwane"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "build",
+    "dist"
+  ]
+}
